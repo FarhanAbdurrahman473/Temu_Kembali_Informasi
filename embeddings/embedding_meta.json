@@ -1,0 +1,18 @@
+{
+  "model_name": "intfloat/multilingual-e5-base",
+  "dimension": 768,
+  "max_seq_length": 512,
+  "query_prefix": "query: ",
+  "passage_prefix": "passage: ",
+  "normalize_embeddings": true,
+  "document_text": "title + '. ' + content_clean",
+  "jumlah_dokumen": 250,
+  "library_versions": {
+    "python": "3.13.0",
+    "torch": "2.16.0+cpu",
+    "sentence_transformers": "6.3.0",
+    "transformers": "5.27.1"
+  },
+  "dibuat_pada": "2026-12-29T14:20:15",
+  "waktu_encoding_detik": 273.98
+}

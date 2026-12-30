@@ -1,0 +1,13 @@
+pandas>=2.0
+numpy>=1.24
+PySastrawi>=1.2.0
+scikit-learn>=1.3
+streamlit>=1.50
+sentence-transformers>=6.0,<7.0
+transformers>=5.0,<6.0
+
+# PyTorch CPU-only untuk Streamlit Community Cloud (Linux) agar tidak menarik wheel CUDA (~2 GB).
+# Di Windows/macOS lokal tetap memakai torch biasa dari PyPI.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0+cpu; sys_platform == "linux"
+torch==2.16.0; sys_platform != "linux"

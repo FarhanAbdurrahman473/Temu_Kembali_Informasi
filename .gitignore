@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit secrets / kredensial (JANGAN di-commit)
+.streamlit/secrets.toml
+.env
+
+# Cache, log, dan unduhan model
+.cache/
+.huggingface/
+*.log
+
+# Build & tooling
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+tugas3_ir/Tutorial_Upload_GitHub_dan_Publish_Streamlit.md
+
+# CATATAN:
+# Jangan mengabaikan folder data/, index/, embeddings/, evaluation/, dan src/.
+# Semua folder tersebut berisi file yang dibutuhkan aplikasi Streamlit saat deploy.
